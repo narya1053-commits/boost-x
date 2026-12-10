@@ -2,7 +2,8 @@
 // quote posts on X listed in POSTS.json, not the code. This program only
 // hands that list to the grader: it reads POSTS.json from the repository
 // root, checks it holds 1 to 4 post addresses, and writes it unchanged
-// to /output/POSTS.json, then exits 0.
+// to /output/POSTS.json, then exits 0. The house reads the posts' counts
+// from X itself; nothing this program writes is scored.
 //
 // Outside the grader's container, MAKEFUN_BOT_DIR and
 // MAKEFUN_OUTPUT_DIR stand in for /bot and /output:
